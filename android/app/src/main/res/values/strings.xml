@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">BoaMe listens for your configured volume-key SOS pattern while the screen is locked or the app is not open. It does not read screen content.</string>
+</resources>
